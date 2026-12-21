@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="Teo, el inspector digital"><style>
+@keyframes f1{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes f2{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.fa{animation:f1 3.2s ease-in-out infinite}.fb{animation:f2 3.8s ease-in-out infinite}.sig{animation:blink 1.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.fa,.fb,.sig{animation:none}}
+</style><circle cx="205" cy="250" r="185" fill="#FFF4D6"/>
+
+<!-- body / jacket -->
+<path d="M90 440 q0 -110 110 -116 q110 6 110 116z" fill="#0F2A44"/>
+<path d="M176 326 l24 40 l24 -40z" fill="#FFFFFF"/>
+<path d="M190 330 l10 70 l10 -70z" fill="#E76F51"/>
+<!-- badge -->
+<circle cx="262" cy="386" r="20" fill="#FFB703"/><path d="M252 386 l7 7 l13 -14" stroke="#0F2A44" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- neck -->
+<rect x="182" y="290" width="36" height="40" rx="12" fill="#C98B62"/>
+<!-- head -->
+<ellipse cx="200" cy="215" rx="88" ry="96" fill="#D9A07A"/>
+<!-- ears -->
+<ellipse cx="112" cy="222" rx="14" ry="20" fill="#D9A07A"/><ellipse cx="288" cy="222" rx="14" ry="20" fill="#D9A07A"/>
+<!-- hair (curly top) -->
+<g fill="#2B1B14"><circle cx="140" cy="150" r="30"/><circle cx="175" cy="128" r="32"/><circle cx="215" cy="124" r="33"/><circle cx="252" cy="140" r="30"/><circle cx="276" cy="168" r="22"/><circle cx="122" cy="176" r="20"/></g>
+<!-- headset -->
+<path d="M106 210 q-4 -112 94 -114 q98 2 94 114" stroke="#2A9D8F" stroke-width="10" fill="none"/>
+<rect x="96" y="200" width="22" height="42" rx="10" fill="#2A9D8F"/>
+<path d="M107 240 q6 40 50 44" stroke="#2A9D8F" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="160" cy="284" r="7" fill="#2A9D8F"/>
+<line x1="290" y1="150" x2="318" y2="96" stroke="#0F2A44" stroke-width="6" stroke-linecap="round"/><circle cx="320" cy="92" r="9" fill="#E76F51"/>
+<path class="sig" d="M334 76 a22 22 0 0 1 6 30" stroke="#2A9D8F" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- eyebrows -->
+<path d="M146 186 q20 -12 40 -2" stroke="#2B1B14" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M214 178 q20 -10 40 4" stroke="#2B1B14" stroke-width="7" stroke-linecap="round" fill="none"/>
+<!-- left eye normal with round glasses -->
+<circle cx="166" cy="214" r="26" fill="#FFFFFF" stroke="#0F2A44" stroke-width="6"/>
+<circle cx="170" cy="215" r="8" fill="#0F2A44"/><circle cx="173" cy="212" r="3" fill="#fff"/>
+<line x1="192" y1="212" x2="206" y2="212" stroke="#0F2A44" stroke-width="6"/>
+<!-- nose, smile -->
+<path d="M200 226 q-8 20 6 22" stroke="#B27552" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M168 266 q32 26 66 -2" stroke="#7A2E1F" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="146" cy="250" r="10" fill="#E76F51" opacity=".35"/>
+
+<!-- social pins on jacket -->
+<g>
+<circle cx="128" cy="400" r="17" fill="#E76F51"/><path d="M128 410 l-9 -9 a5.5 5.5 0 0 1 9 -7 a5.5 5.5 0 0 1 9 7z" fill="#fff"/>
+<circle cx="164" cy="372" r="17" fill="#FFB703"/><path d="M155 364 h18 a3 3 0 0 1 3 3 v9 a3 3 0 0 1 -3 3 h-10 l-6 5 v-5 h-2 a3 3 0 0 1 -3 -3 v-9 a3 3 0 0 1 3 -3z" fill="#0F2A44"/>
+<circle cx="160" cy="416" r="15" fill="#2A9D8F"/><text x="160" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#fff">@</text>
+<circle cx="236" cy="420" r="14" fill="#FFFFFF"/><path d="M231 413 l12 7 l-12 7z" fill="#E76F51"/>
+</g>
+<!-- floating social bubbles -->
+<g class="fa">
+<rect x="18" y="96" width="74" height="40" rx="20" fill="#E76F51"/><path d="M40 125 l-8 -8 a5 5 0 0 1 8 -6 a5 5 0 0 1 8 6z" fill="#fff"/><text x="70" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="16" fill="#fff">+99</text>
+<path d="M40 136 l-6 12 l14 -12z" fill="#E76F51"/>
+</g><g class="fb"><circle cx="52" cy="300" r="26" fill="#2A9D8F"/><path d="M41 300 a11 11 0 1 1 4 8 l-7 3 l2 -7" stroke="#fff" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="352" cy="190" r="24" fill="#FFB703"/><circle cx="347" cy="182" r="5" fill="#0F2A44"/><circle cx="362" cy="196" r="5" fill="#0F2A44"/><circle cx="345" cy="198" r="5" fill="#0F2A44"/><path d="M347 182 L345 198 M347 182 L362 196" stroke="#0F2A44" stroke-width="3"/>
+<rect x="318" y="250" width="66" height="34" rx="17" fill="#0F2A44"/><path d="M336 262 h6 v12 h-6z M342 262 l6 -6 a3 3 0 0 1 4 2 l-1 5 h7 a3 3 0 0 1 3 3 l-2 8 a3 3 0 0 1 -3 2 h-14" fill="#FFB703"/>
+</g>
+<!-- arm raising magnifier over right eye -->
+<path d="M300 440 q20 -70 10 -110 q-6 -30 -40 -60" stroke="#0F2A44" stroke-width="34" fill="none" stroke-linecap="round"/>
+<circle cx="266" cy="266" r="18" fill="#D9A07A"/>
+<rect x="258" y="238" width="16" height="44" rx="8" transform="rotate(-35 266 260)" fill="#E76F51"/>
+<circle cx="236" cy="210" r="42" fill="#FFFFFF" stroke="#FFB703" stroke-width="12"/>
+<circle cx="236" cy="210" r="42" fill="#BFE3DE" opacity=".3"/>
+<!-- magnified eye -->
+<circle cx="238" cy="212" r="17" fill="#0F2A44"/><circle cx="244" cy="205" r="6" fill="#fff"/>
+<path d="M210 186 a32 32 0 0 1 24 -12" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>
